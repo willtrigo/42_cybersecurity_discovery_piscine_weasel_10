@@ -1,0 +1,3 @@
+http://cybersec.42sp.org.br:3317/content/flag/flag.txt
+
+42BCN{f1r5tFl4gG00dJ08}
